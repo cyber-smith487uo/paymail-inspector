@@ -79,8 +79,8 @@ func GetPKI(pkiUrl, alias, domain string) (pki *PKIResponse, err error) {
 	// Check the PubKey length
 	if len(pki.PubKey) == 0 {
 		err = fmt.Errorf("pki response is missing a PubKey value")
-	} else if len(pki.PubKey) != pubKeyLength {
-		err = fmt.Errorf("returned pubkey is not the required length of %d, got: %d", pubKeyLength, len(pki.PubKey))
+	} else if len(pki.PubKey) != PubKeyLength {
+		err = fmt.Errorf("returned pubkey is not the required length of %d, got: %d", PubKeyLength, len(pki.PubKey))
 	}
 
 	return
